@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chili panda</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- cdn Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Nav Bar -->
+
+    <nav class="navbar navbar-expand-lg bg-body-light ">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img width="100px" src="./media/logo.png" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto me-5 gap-lg-5">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./Order.html">Order Online</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./Reservation.html">Reservation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#contact">Contact</a>
+                    </li>
+
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Menu
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./Breakfast.html">Breakfast</a></li>
+                            <li><a class="dropdown-item" href="./Lunch.html">Lunch</a></li>
+                            <li><a class="dropdown-item" href="./Dinner.html">Dinner</a></li>
+                        </ul>
+                    </li>
+                    <a class="btn btn-primary" href="./Login.html" role="button">Log in</a>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- home -->
+    <section id="home">
+        <div class="home-container">
+            <h3>WELCOME TO</h3>
+            <h1>Chili Panda</h1>
+        </div>
+
+    </section>
+    <!-- About -->
+    <section id="about">
+        <div class="container py-5">
+            <h1 class="text-center mb-4">About Us</h1>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0 ">
+                    <img src="https://expatliving.net/hong-kong/wp-content/uploads/sites/4/2022/12/Chilli-Fagara-food.jpg"
+                        alt="Chili Panda Dish" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-md-6">
+                    <p class="fs-5">
+                        Welcome to <strong>Chili Panda</strong> – where bold flavors meet playful vibes!
+                        <br><br>
+                        At Chili Panda, we bring the heart of authentic Chinese cuisine to your table with a modern
+                        twist. From sizzling <em>Kung Pao Chicken</em> to delicate handmade dumplings, every dish is
+                        crafted with fresh ingredients, vibrant spices, and a pinch of creativity.
+                        <br><br>
+                        Our signature charm? A blend of traditional recipes, contemporary flair, and a loveable panda
+                        mascot that adds fun to every bite. Whether you're here for a spicy feast or a cozy bowl of
+                        noodles, Chili Panda promises a flavorful adventure.
+                        <br><br>
+                        🍜 <strong>Fast. Fresh. Fiery.</strong> That’s the Chili Panda way.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Galllery -->
+    <section id="gallery">
+        <h1 class="text-center mb-4">Galllery</h1>
+        <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+                    aria-label="Slide 5"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://media.istockphoto.com/id/483120255/photo/asian-oranage-chicken-with-green-onions.jpg?s=612x612&w=0&k=20&c=0T_g_J5OSnmCei1Slgr1128wzAhzceRvLjd94R3gkgs="
+                        class="d-block w-100 h-50" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.shutterstock.com/image-photo/happy-waiter-bring-beef-slices-600nw-1509552476.jpg"
+                        class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://manila.newworldhotels.com/wp-content/uploads/sites/17/2014/06/Cafe_3.jpg"
+                        class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV9UpTjy7OdRGVcQ75N4hrsvHsv0e6CPpp6w&s"
+                        class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://media.istockphoto.com/id/459111185/photo/family-enjoying-meal-in-traditional-chinese-clothing.jpg?s=612x612&w=0&k=20&c=_kLdz887MKfrli5HOaRUFCxk4LpNnLs98M45vN86frk="
+                        class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://png.pngtree.com/background/20230516/original/pngtree-chinese-restaurant-inside-with-many-asian-lanterns-on-the-walls-picture-image_2601801.jpg"
+                        class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <!-- chefs -->
+    <section id="chefs">
+        <div class="chefs-container">
+            <div class="fw-bold text-center py-5">
+                <h1>Our Chefs</h1>
+            </div>
+            <div class="row pb-4">
+                <div class="col-md-4">
+                    <div class="card" style="width: 100%;">
+                        <div class="d-flex justify-content-center align-items-center mt-3">
+                            <img src="https://etimg.etb2bimg.com/photo/97115788.cms" class="rounded-circle" alt="..."
+                                height="250px" width="250px">
+                        </div>
+
+                        <div class="card-body">
+                            <h2 class="text-center my-2 fs-bold">Chef Pillai</h2>
+                            <p class="card-text text-center">Chef Suresh Pillai, also known as Chef Pillai, is a
+                                celebrity chef,
+                                restaurateur, and TV personality. He's renowned for his expertise in Kerala cuisine and
+                                his ability to blend traditional flavors with modern culinary techniques.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 100%;">
+                        <div class="d-flex justify-content-center align-items-center mt-3">
+                            <img src="https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2025/04/28021830/1-42.jpg?tr=w-480,f-jpg,pr-true"
+                                class="rounded-circle" alt="..." height="250px" width="250px">
+                        </div>
+
+                        <div class="card-body">
+                            <h2 class="text-center my-2 fs-bold">Chef Regi Mathew</h2>
+                            <p class="card-text text-center">Chef Regi Mathew, a seasoned master chef with over three
+                                decades of unwavering dedication, embodies a lifelong devotion to the art of cooking and
+                                serving. With a diverse educational background, his profound culinary education finds
+                                its roots.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 100%;">
+                        <div class="d-flex justify-content-center align-items-center mt-3">
+                            <img src="https://img-mm.manoramaonline.com/content/dam/mm/mo/pachakam/features/images/2024/3/8/chef-latha-k.jpg"
+                                class="rounded-circle" alt="..." height="250px" width="250px">
+                        </div>
+
+                        <div class="card-body">
+                            <h2 class="text-center my-2 fs-bold">Chef Lath K</h2>
+                            <p class="card-text text-center">Chef Latha K is a prominent chef from Kerala, India, known
+                                for being the first female chef from Kozhikode and for her expertise in traditional
+                                Kerala cuisine.She is recognized for her passion for preserving and innovating
+                                traditional flavors. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+    <!-- Contact -->
+     <section id="contact">
+        <footer class="text-white pt-5 pb-4" style="background-color: #c41e3a;">
+  <div class="container text-md-left">
+    <div class="row text-md-left">
+
+      <!-- Logo & Description -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">Chili Panda</h5>
+        <p>
+          Experience the fiery, flavorful world of Chinese cuisine with a modern twist — only at Chili Panda.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">Quick Links</h5>
+        <p><a href="#home" class="text-white text-decoration-none">Home</a></p>
+        <p><a href="#about" class="text-white text-decoration-none">About</a></p>
+        <p><a href="#menu" class="text-white text-decoration-none">Menu</a></p>
+        <p><a href="#Reservation" class="text-white text-decoration-none">Reservation</a></p>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold">Contact</h5>
+        <p><i class="fas fa-home mr-3"></i> 123 Panda Street, Chinatown</p>
+        <p><i class="fas fa-envelope mr-3"></i> info@chilipanda.com</p>
+        <p><i class="fas fa-phone mr-3"></i> +91 98765 43210</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mt-3 text-center">
+        <h5 class="text-uppercase mb-4 font-weight-bold">Follow Us</h5>
+        <a href="#" class="text-white me-4"><i class="fab fa-facebook-f fa-lg"></i></a>
+        <a href="#" class="text-white me-4"><i class="fab fa-instagram fa-lg"></i></a>
+        <a href="#" class="text-white me-4"><i class="fab fa-twitter fa-lg"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="row mt-4">
+      <div class="col-md-12 text-center">
+        <p class="mb-0">© 2025 Chili Panda. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+     </section>
+
+</body>
+
+</html>

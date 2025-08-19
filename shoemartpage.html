@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+         body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #333;
+      color: #14e761;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    #products {
+      padding: 20px;
+      text-align: center;
+      
+    }
+
+    #products div {
+      display: inline-block;
+      width: 250px;
+      margin: 15px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background-color: #f9f9f9;
+    }
+
+    #products img {
+      width: 50%;
+      border-radius: 10px;
+    }
+
+    .button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+
+    #contact {
+      padding: 20px;
+      background-color: #f0f0f0;
+    }
+
+    form {
+      max-width: 400px;
+      margin: auto;
+      text-align: left;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0 15px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    </style>
+</head>
+<body>
+    <header>
+   <i> <h1 >The ShoeMart</h1></i>
+    <nav>
+      <a href="#">Home</a> |
+      <a href="">Products</a> |
+      <a href="./contact.html">Contact</a> |
+      <a href="./Cart.html">Cart</a>
+      
+    </nav>
+    <nav style="text-align: right;">
+        <a href="./login.html" style="">Logout</a>
+    </nav>
+    <hr>
+  </header>
+
+  <section id="products">
+   <u> <h2 id="products" style="color: #020202;">Products</h2></u>
+  <div id="products">
+    <h3>Red Tape</h3>
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSXAW-TDqca6ZojiZY1FX5J34QPzKqaLMbeRixa45ii8bfe4czkuE0iWu5c9q23C7VOvmmwqWriPVGiqXAqCssAAJoqNSpLYTQbQDKi5A_53Cv1wdSkQSicEg" alt="product1">
+    <p>Red Tape Mens Casual Sneaker Shoes</p>
+    <p>Price:₹499</p>
+    <a href="./Cart.html" class="button" style="text-align: center;">Add to cart</a>
+</div>
+<div>
+    <h3>PUMA</h3>
+    <img  src="https://m.media-amazon.com/images/I/61gEz4W5h4L._SY575_.jpg" alt="product1">
+    <p>Puma Unisex Adult Badminton Smash Sprint Tennis Shoe</p>
+    <p>Price:₹2499</p>
+    <a href="./Cart.html" class="button" style="text-align: center;">Add to cart</a>
+</div>
+<div>
+    <h3>Adidas</h3>
+    <img src="https://rukminim2.flixcart.com/image/850/1000/xif0q/shoe/q/s/n/-original-imah25hq9y8t3ukf.jpeg?q=20&crop=false" alt="product1">
+    <p>Runesy M Running Shoes For Men </p>
+    <p>Price:₹2399</p>
+    <a href="./Cart.html" class="button" style="text-align: center;">Add to cart</a>
+</div>
+<div>
+    <h3>Nike</h3>
+    <img src="https://static.wixstatic.com/media/657697_1c6e792fcb14416d877fb69a33e68527~mv2.jpg/v1/fill/w_519,h_566,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/657697_1c6e792fcb14416d877fb69a33e68527~mv2.jpg" alt="product1">
+    <p>Nike Shoe for Men Premium 6@is the perfect choice for the modern man.</p>
+    <p>Price:₹2499</p>
+  <a href="./Cart.html" class="button" style="text-align: center;">Add to cart</a>
+</div>
+<div>
+    <h3>Asian</h3>
+    <img src="https://assets.myntassets.com/w_412,q_60,dpr_2,fl_progressive/assets/images/2024/JULY/29/6xDjrKNT_1c000df180b841b690cd7ac98984e554.jpg" alt="product1">
+    <p>Men Colourblocked Round Toe Mid-Top Sneakers</p>
+    <p>Price:₹999</p>
+   <a href="./Cart.html" class="button" style="text-align: center;">Add to cart</a>
+</div>
+<div>
+    <h3>Reebok</h3>
+    <img src="https://i.pinimg.com/736x/46/2e/88/462e88ec0e0307a5f03c1147d71e64ce.jpg" alt="product1">
+    <p>Reebok Men&amp;#039;s PUMP TZ [ White ] Basketball Shoes </p>
+    <p>Price:₹2999</p>
+ <a href="./Cart.html" class="button" style="text-align: center;">Add to cart</a>
+</div>
+  </section>
+  <hr>
+  <section>
+    <center><h2>Contact Us</h2></center>
+    <form>
+      <label>Name:</label><br>
+      <input type="text" name="name"><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" name="email"><br><br>
+
+      <label>Message:</label><br>
+      <textarea name="message" rows="4" cols="30"></textarea><br><br>
+
+     <center> <button class="button">Send</button></center>
+    </form>
+  </section>
+  <hr>
+  <footer>
+    <p>MOST SEARCHED IN Footwear:CONVERSE SHOES ONLINEF SPORTS SHOESKIDS SPORTS SHOESBEST SNEAKERS FOR MENBENETTON SHOESCROCS FOR MENLIBERTY FORMAL SHOESLEE COOPER SHOES ONLINEMEN FOOTWEARPUMA SHOEONLINE SANDALSPUMA SANDALS ONLINEADIDAS SLIPPERSSLIPERSADIDAS SHOES ONLINEBASKETBALL SHOES INDIAPUMA FOOTBALL SHOESSPORT SHOES ONLINEBLACKBERRY PHONES WITH PRICEBROGUE SHOESCARLTON LONDON SHOESSNEAKERSGOLF SHOESPUMPS HEELSVOLLEYBALL SHOESBEIGE WEDGES</p>
+  </footer>
+</body>
+</html>

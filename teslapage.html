@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesla</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <!--CDN Awesome  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Nav Bar -->
+    <nav class="navbar navbar-expand-lg bg-light sticky-top py-1">
+        <div class="container-fluid">
+            <!-- Left: Logo -->
+            <a class="navbar-brand" href="#"><img width="150px" src="./logo (2).png" alt="Logo"></a>
+
+            <!-- Mobile Toggler -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Center & Right: Nav Links + Icons -->
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="d-flex justify-content-between w-100 align-items-center">
+
+                    <!-- Centered Nav Links -->
+                    <div class="navbar-nav mx-auto">
+                        <!-- NAVBAR LINK -->
+                        <li class="nav-item dropdown vehicles-dropdown position-static">
+                            <a class="nav-link dropdown-toggle" href="#" id="vehiclesDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Vehicles
+                            </a>
+
+                            <!-- Mega Dropdown Menu -->
+                            <div class="dropdown-menu w-100 p-4 mt-0 rounded-0 border-0 shadow"
+                                aria-labelledby="vehiclesDropdown">
+                                <div class="row">
+                                    <!-- Cars Section -->
+                                    <div class="col-lg-9 d-flex flex-wrap justify-content-start">
+                                        <!-- Each car item -->
+                                        <div class="text-center m-3">
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Vehicles-Model-S-New.png"
+                                                width="120">
+                                            <p class="mt-2 mb-1 fw-bold">Model S</p>
+                                            <div class="text-dark">
+                                                <a href="#" class="me-2">Learn</a>
+                                                <a href="#">Order</a>
+                                            </div>
+                                        </div>
+
+                                        <div class="text-center m-3">
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Vehicles-Model-3-Performance-LHD.png"
+                                                width="120">
+                                            <p class="mt-2 mb-1 fw-bold">Model 3</p>
+                                            <a href="#" class="me-2">Learn</a>
+                                            <a href="#">Order</a>
+                                        </div>
+
+                                        <!-- Add more car models below -->
+                                    </div>
+
+                                    <!-- Right Links -->
+                                    <div class="col-lg-3 border-start ps-4">
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Current Offers</a></li>
+                                            <li><a href="#">Demo Drive</a></li>
+                                            <li><a href="#">Trade-In</a></li>
+                                            <li><a href="#">Help Me Choose</a></li>
+                                            <li><a href="#">Compare</a></li>
+                                            <li><a href="#">Workshops</a></li>
+                                            <li><a href="#">Help Me Charge</a></li>
+                                            <li><a href="#">Fleet</a></li>
+                                            <li><a href="#">Semi</a></li>
+                                            <li><a href="#">Roadster</a></li>
+                                            <li><a href="#">Federal Tax Credit</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- ENERGY DROPDOWN -->
+                        <li class="nav-item dropdown position-static">
+                            <a class="nav-link dropdown-toggle fw-bold" href="#" id="energyDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Energy
+                            </a>
+                            <div class="dropdown-menu w-100 mt-0 py-4 px-5 border-0 shadow"
+                                aria-labelledby="energyDropdown">
+                                <div class="row">
+
+                                    <!-- Left Product Items -->
+                                    <div class="col-lg-9 d-flex justify-content-around text-center">
+                                        <div>
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Energy-Solar-Panels.png"
+                                                class="mb-2" width="100" />
+                                            <h6 class="fw-bold">Solar Panels</h6>
+                                            <a href="#">Learn</a> &nbsp; <a href="#">Order</a>
+                                        </div>
+                                        <div>
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Energy-Solar-Roof.png"
+                                                class="mb-2" width="100" />
+                                            <h6 class="fw-bold">Solar Roof</h6>
+                                            <a href="#">Learn</a> &nbsp; <a href="#">Order</a>
+                                        </div>
+                                        <div>
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Energy-Powerwall-US.png"
+                                                class="mb-2" width="60" />
+                                            <h6 class="fw-bold">Powerwall</h6>
+                                            <a href="#">Learn</a> &nbsp; <a href="#">Order</a>
+                                        </div>
+                                        <div>
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Energy-Megapack.png"
+                                                class="mb-2" width="120" />
+                                            <h6 class="fw-bold">Megapack</h6>
+                                            <a href="#">Learn</a>
+                                        </div>
+                                    </div>
+
+                                    <!-- Right Side Links -->
+                                    <div class="col-lg-3 border-start ps-4">
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Schedule a Consultation</a></li>
+                                            <li><a href="#">Why Solar</a></li>
+                                            <li><a href="#">Incentives</a></li>
+                                            <li><a href="#">Support</a></li>
+                                            <li><a href="#">Partner with Tesla</a></li>
+                                            <li><a href="#">Commercial</a></li>
+                                            <li><a href="#">Utilities</a></li>
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="nav-item dropdown position-static">
+                            <a class="nav-link dropdown-toggle fw-bold" href="#" id="energyDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Charging
+                            </a>
+                            <div class="dropdown-menu w-100 mt-0 py-4 px-5 border-0 shadow"
+                                aria-labelledby="energyDropdown">
+                                <div class="row">
+
+                                    <!-- Left Product Items -->
+                                    <div class="col-lg-9 d-flex justify-content-around text-center">
+                                        <div>
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Charging.png"
+                                                class="mb-2" width="100" />
+                                            <h6 class="fw-bold">Charging</h6>
+                                            <a href="#">Learn</a> &nbsp;
+                                        </div>
+                                        <div>
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Home-Charging.png"
+                                                class="mb-2" width="100" />
+                                            <h6 class="fw-bold">Home Charging</h6>
+                                            <a href="#">Learn</a> &nbsp; <a href="#">Order</a>
+                                        </div>
+                                        <div>
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Supercharging-NA.png"
+                                                class="mb-2" width="100" />
+                                            <h6 class="fw-bold">Super Charging</h6>
+                                            <a href="#">Learn</a> &nbsp; <a href="#">Order</a>
+                                        </div>
+                                        <div>
+                                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Mega-Menu-Charging-Charging-for-Business.png"
+                                                class="mb-2" width="120" />
+                                            <h6 class="fw-bold">Charging for Bussiness</h6>
+                                            <a href="#">Learn</a>&nbsp; <a href="#">Order</a>
+                                        </div>
+                                    </div>
+
+                                    <!-- Right Side Links -->
+                                    <div class="col-lg-3 border-start ps-4">
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Help Me Charge
+                                                </a></li>
+                                            <li><a href="#">Charging Calculator</a></li>
+                                            <li><a href="#">Charging with NACS</a></li>
+                                            <li><a href="#">SuperCharger vote</a></li>
+
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </li>
+                        <a class="nav-link" href="#">Discover</a>
+                        <a class="nav-link" href="#">Shop</a>
+                    </div>
+
+                    <!-- Right Icons -->
+                    <div class="nav-icons d-flex gap-3 pe-3 fs-5">
+                        <i class="fa-regular fa-circle-question fs-5"></i>
+                        <i class="fa-solid fa-globe"></i>
+
+                        <i class="fa-regular fa-circle-user fs-5"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Carousel -->
+   <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+  </div>
+
+  <!-- Carousel Items -->
+  <div class="carousel-inner py-4">
+    
+    <!-- Slide 1 -->
+    <div class="carousel-item active position-relative">
+      <img
+        src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-FTC-Desktop.png"
+        class="d-block w-100 rounded-4 object-fit-cover"
+        style="height: 80vh; object-position: center;"
+        alt="Tesla Promo" />
+
+      <!-- Top Center Caption -->
+      <div class="position-absolute top-0 start-50 translate-middle-x text-white text-center w-100 px-3 pt-5" style="z-index: 10;">
+        <div class="container">
+          <h1 class="fw-bold fs-4 fs-md-2">$7,500 Federal Tax Credit Ending</h1>
+          <p class="fs-6 fs-md-5 mb-3">Limited Inventory — Take Delivery Now</p>
+          <div class="d-flex justify-content-center gap-3 flex-wrap mt-2">
+            <a class="btn btn-primary px-4" href="#">Order Model 3</a>
+            <a class="btn btn-primary px-4" href="#">Order Model Y</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item position-relative">
+      <img
+        src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Desktop-US-July.png"
+        class="d-block w-100 rounded-4 object-fit-cover"
+        style="height: 80vh; object-position: center;"
+        alt="Tesla Promo" />
+
+      <!-- Top Center Caption -->
+      <div class="position-absolute top-0 start-50 translate-middle-x text-white text-center w-100 px-3 pt-5" style="z-index: 10;">
+        <div class="container">
+          <h1 class="fw-bold fs-4 fs-md-2">Model 3</h1>
+          <p class="fs-6 fs-md-5 mb-3">From $299/mo for a Limited Time</p>
+          <div class="d-flex justify-content-center gap-3 flex-wrap mt-2">
+            <a class="btn btn-primary px-4" href="#">Order Now</a>
+            <a class="btn btn-light px-4" href="#">View Inventory</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Carousel Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+    <!-- Carousel 2 -->
+
+    <div id="carousel2ExampleCaptions2" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel2ExampleCaptions2" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carousel2ExampleCaptions2" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carousel2ExampleCaptions2" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carousel2ExampleCaptions2" data-bs-slide-to="3"
+                aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#carousel2ExampleCaptions2" data-bs-slide-to="4"
+                aria-label="Slide 5"></button>
+        </div>
+
+        <div class="carousel-inner p-5">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active position-relative">
+                <img class="d-block w-100 rounded"
+                    src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-Y-Desktop-US.png"
+                    alt="Model Y">
+                <div class="position-absolute top-0 start-0 p-3">
+                    <h5 class="fs-4 fw-bold ps-4 text-white">Midsize SUV</h5>
+                </div>
+                <div class="position-absolute bottom-0 start-0 ps-5 pb-4 text-white">
+                    <h1 class="fs-1 fw-bold">MODEL Y</h1>
+                    <a class="fs-4 text-white d-block mb-3"
+                        href="https://www.tesla.com/modely/design?financeModalTab=finance_options&financeProduct=finplat.AUTO_LEASE%3AOPERATIONAL_LEASE%3ACT_PRIVATE#overview">
+                        From $349/mo for Limited Time
+                    </a>
+                    <div class="d-flex gap-3">
+                        <a class="btn btn-primary px-4" href="https://www.tesla.com/modely/design#overview">Order
+                            Now</a>
+                        <a class="btn btn-light px-4" href="https://www.tesla.com/modely">View More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item position-relative">
+                <img class="d-block w-100 rounded"
+                    src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-3-Desktop-US.png"
+                    alt="Model 3">
+                <div class="position-absolute top-0 start-0 p-3">
+                    <h5 class="fs-4 fw-bold ps-4 text-white">Sports Sedan</h5>
+                </div>
+                <div class="position-absolute bottom-0 start-0 ps-5 pb-4 text-white">
+                    <h1 class="fs-1 fw-bold">MODEL 3</h1>
+                    <a class="fs-4 text-white d-block mb-3" href="https://www.tesla.com/model3/design#overview">
+                        From $299/mo Lease Offer
+                    </a>
+                    <div class="d-flex gap-3">
+                        <a class="btn btn-primary px-4" href="https://www.tesla.com/model3/design#overview">Order
+                            Now</a>
+                        <a class="btn btn-light px-4" href="https://www.tesla.com/model3">View More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item position-relative">
+                <img class="d-block w-100 rounded"
+                    src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Cybertruck-Desktop-US.png"
+                    alt="Model X">
+                <div class="position-absolute top-0 start-0 p-3">
+                    <h5 class="fs-4 fw-bold ps-4 text-white">Utility Truck</h5>
+                </div>
+                <div class="position-absolute bottom-0 start-0 ps-5 pb-4 text-white">
+                    <h1 class="fs-1 fw-bold">CYBER TRUCK</h1>
+                    <a class="fs-4 text-white d-block mb-3" href="https://www.tesla.com/modelx/design#overview">
+                        2.49% APR — Or 0% APR With FSD (Supervised)
+
+                    </a>
+                    <div class="d-flex gap-3">
+                        <a class="btn btn-primary px-4" href="https://www.tesla.com/modelx/design#overview">Order
+                            Now</a>
+                        <a class="btn btn-light px-4" href="https://www.tesla.com/modelx">View More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 (placeholder) -->
+            <div class="carousel-item position-relative">
+                <img class="d-block w-100 rounded"
+                    src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-X-Desktop-US.png"
+                    alt="Model X">
+                <div class="position-absolute top-0 start-0 p-3">
+                    <h5 class="fs-4 fw-bold ps-4 text-white">Luxury SUV</h5>
+                </div>
+                <div class="position-absolute bottom-0 start-0 ps-5 pb-4 text-white">
+                    <h1 class="fs-1 fw-bold">MODEL X</h1>
+                    <a class="fs-4 text-white d-block mb-3" href="https://www.tesla.com/modelx/design#overview">
+                        Starting at $79,990
+                    </a>
+                    <div class="d-flex gap-3">
+                        <a class="btn btn-primary px-4" href="https://www.tesla.com/modelx/design#overview">Order
+                            Now</a>
+                        <a class="btn btn-light px-4" href="https://www.tesla.com/modelx">View More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item position-relative">
+                <img class="d-block w-100 rounded"
+                    src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-S-Desktop-US.png"
+                    alt="Model X">
+                <div class="position-absolute top-0 start-0 p-3">
+                    <h5 class="fs-4 fw-bold ps-4 text-white">Luxury Sedan</h5>
+                </div>
+                <div class="position-absolute bottom-0 start-0 ps-5 pb-4 text-white">
+                    <h1 class="fs-1 fw-bold">MODEL S</h1>
+                    <a class="fs-4 text-white d-block mb-3" href="https://www.tesla.com/modelx/design#overview">
+                        From $84,990
+                    </a>
+                    <div class="d-flex gap-3">
+                        <a class="btn btn-primary px-4" href="https://www.tesla.com/modelx/design#overview">Order
+                            Now</a>
+                        <a class="btn btn-light px-4" href="https://www.tesla.com/modelx">View More</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel2ExampleCaptions2"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel2ExampleCaptions2"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- Offers -->
+    <section class="container py-5">
+        <div class="row justify-content-center gx-4 gy-4">
+            <!-- Card 1 -->
+            <div class="col-12 col-lg-6">
+                <div class="card border-0 rounded-4 overflow-hidden h-100" style="background-color: #f0f4f8;">
+                    <div class="row g-0 align-items-center">
+                        <!-- Text -->
+                        <div class="col-12 col-md-8">
+                            <div class="card-body">
+                                <h1 class="card-title fs-1 fw-bold ps-md-3 pt-3">Current Offers</h1>
+                                <p class="card-text ps-md-4">Limited inventory. Take delivery today.</p>
+                                <a class="btn btn-light ms-md-4 border border-black px-5 mb-3" href="#">Learn More</a>
+                            </div>
+                        </div>
+                        <!-- Image -->
+                        <div class="col-12 col-md-4">
+                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Grid-Current-Offers.jpg"
+                                class="img-fluid object-fit-cover w-100" style="max-height: 270px;" alt="Current Offer">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-lg-6">
+                <div class="card border-0 rounded-4 overflow-hidden h-100" style="background-color: #f0f4f8;">
+                    <div class="row g-0 align-items-center">
+                        <!-- Text -->
+                        <div class="col-12 col-md-8">
+                            <div class="card-body">
+                                <h1 class="card-title fs-1 fw-bold ps-md-4 pt-4">New Feature: In-Car AI</h1>
+                                <p class="card-text ps-md-4">Grok is now available.</p>
+                                <a class="btn btn-light ms-md-4 border border-black px-5 mb-3" href="#">Learn More</a>
+                            </div>
+                        </div>
+                        <!-- Image -->
+                        <div class="col-12 col-md-4">
+                            <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/Homepage-Grid-AI"
+                                class="img-fluid object-fit-cover w-100" style="max-height: 220px;" alt="In-Car AI">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  -->
+    <section class="container-fluid my-5 px-3 px-md-5">
+  <div class="card border-0 rounded-3 overflow-hidden shadow-lg">
+    <div class="row g-0 flex-column flex-md-row">
+
+      <!-- YouTube Video (Responsive) -->
+      <div class="col-12 col-md-8">
+        <div class="ratio ratio-16x9">
+          <iframe
+            src="https://www.youtube.com/embed/tlThdr3O5Qo"
+            title="Full Self-Driving"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            loading="lazy"
+            class="w-100 h-100 border-0"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Image with Overlay Text -->
+      <div class="col-12 col-md-4">
+        <div class="position-relative h-100">
+          <img
+            src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Worlds-First-Autonomous-Car-Delivery-Desktop.png"
+            alt="Autonomous Delivery"
+            class="w-100 h-100"
+            style="object-fit: cover;"
+          />
+          <div
+            class="position-absolute bottom-0 start-0 w-100 text-white p-3"
+            style="background: rgba(0, 0, 0, 0.4);"
+          >
+            <h5 class="fw-bold mb-2">World's First Autonomous Car Delivery</h5>
+            <a class="btn btn-primary btn-sm px-3" href="#">Watch More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- map -->
+    <iframe class="pt-5 px-5 rounded-3"
+        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d26008339.888595875!2d-114.74953702450344!3d34.95910421149288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1stesla%20charging%20station%20in%20united%20ststes!5e0!3m2!1sen!2sin!4v1753641886597!5m2!1sen!2sin"
+        width="100%" height="550" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <!-- Last -->
+    <div class="container pt-5">
+        <div class="card" style="width: 100%; border: none;">
+            <div class="row">
+                <div class="card-body col-md-8">
+                    <h1 class="card-title fs-1 fw-bold">Find Your Charge</h1>
+                    <p class="card-text">View the network of Tesla Superchargers and Destination Chargers available near
+                        you.</p>
+                    <a href="#" class="btn btn-dark">View Network</a>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="col-md-2">
+                    <h1 class="fw-bold">32,251</h1>
+                    <p>Superchargers</p>
+                </div>
+                <div class="col-md-2">
+                    <h1 class="fw-bold">10,453</h1>
+                    <p>Destination Chargers</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carsouel 3 -->
+    <div id="carousel3ExampleCaptions3" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel3ExampleCaptions3" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carousel3ExampleCaptions3" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carousel3ExampleCaptions3" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carousel3ExampleCaptions3" data-bs-slide-to="3"
+                aria-label="Slide 4"></button>
+
+        </div>
+
+        <div class="carousel-inner p-5">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active position-relative" style="height: 80vh;">
+                <!-- Slide Image (fills the container) -->
+                <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Solar-Panels-Desktop.png"
+                    class="d-block w-100 h-100 object-fit-cover rounded" alt="Solar Panels">
+
+                <!-- Text Overlay -->
+                <div class="position-absolute bottom-0 start-0 w-100 p-3 p-md-5 text-white"
+                    style="background: rgba(0, 0, 0, 0.3);">
+                    <div style="max-width: 600px;">
+                        <h1 class="fw-bold fs-5 fs-md-3 fs-lg-1 mb-2">Solar Panels</h1>
+                        <p class="fs-6 fs-md-5 mb-3">Use Solar Energy to Power Your Home and Charge Your Tesla</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a class="btn btn-primary px-4" href="https://www.tesla.com/modely/design#overview">Order
+                                Now</a>
+                            <a class="btn btn-light px-4" href="https://www.tesla.com/modely">View More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Slide 2 -->
+            <div class="carousel-item position-relative" style="height:80vh;">
+                <img class="d-block w-100 h-100 object-fit-cover"
+                    src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Powerwall-Desktop.png"
+                    alt="Model 3">
+
+                <div class="position-absolute bottom-0 start-0 w-100 p-5 pb-4 text-white">
+                    <h1 class="fs-1 fw-bold">Powerwall</h1>
+                    <p>Keep Your Lights On During Outages</p>
+                    <div class="d-flex gap-3">
+                        <a class="btn btn-primary px-4" href="https://www.tesla.com/model3/design#overview">Order
+                            Now</a>
+                        <a class="btn btn-light px-4" href="https://www.tesla.com/model3">View More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item position-relative" style="height: 80vh;">
+                <img class="d-block w-100 h-100 object-fit-cover rounded"
+                    src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Solar-Roof-Desktop.png"
+                    alt="Model X">
+
+                <div class="position-absolute bottom-0 start-0 w-100 p-3 p-md-5 text-white"
+                    style="background: rgba(0, 0, 0, 0.3);">
+                    <div style="max-width: 600px;">
+                        <h1 class="fw-bold fs-4 fs-md-2">Solar Roof</h1>
+                        <p class="fs-6 fs-md-5 mb-3">Generate Clean Energy With Your Roof</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a class="btn btn-primary px-4" href="https://www.tesla.com/modelx/design#overview">Order
+                                Now</a>
+                            <a class="btn btn-light px-4" href="https://www.tesla.com/modelx">View More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 (placeholder) -->
+            <div class="carousel-item position-relative" style="height: 80vh;">
+                <img class="d-block w-100 h-100 object-fit-cover rounded"
+                    src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Megapack-Desktop.jpg"
+                    alt="Megapack">
+
+                <div class="position-absolute bottom-0 start-0 w-100 p-3 p-md-5 text-white"
+                    style="background: rgba(0, 0, 0, 0.3);">
+                    <div style="max-width: 600px;">
+                        <h1 class="fw-bold fs-4 fs-md-2">Megapack</h1>
+                        <p class="fs-6 fs-md-5 mb-3">Massive Batteries for Massive Energy Support</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a class="btn btn-primary px-4" href="https://www.tesla.com/modelx/design#overview">Order
+                                Now</a>
+                            <a class="btn btn-light px-4" href="https://www.tesla.com/modelx">View More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel3ExampleCaptions3"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel3ExampleCaptions3"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- information -->
+    <div class="mx-5">
+        <p class="" style="font-size: 10px; font-weight: 600;">1 Model S and Model X included only when purchased
+            through inventory and must be model year 2025. Frost Blue
+            Metallic excluded. New vehicles and U.S. only. Subject to availability. The cost of the color upgrade will
+            be removed from the final price prior to delivery. <br>
+
+            2 Model X All-Wheel Drive starts at $91,630. Price includes Destination and Order Fees but exclude taxes and
+            other fees. Subject to change. Vehicle shown has upgrades that will increase the price. <br>
+
+            3 Model S All-Wheel Drive starts at $86,630. Price includes Destination and Order Fees but exclude taxes and
+            other fees. Subject to change. Vehicle shown has upgrades that will increase the price.
+        </p>
+    </div>
+    <!-- bottom line -->
+     <div class="d-flex justify-content-center align-items-center p-4 fs-0">
+        <a class="text-decoration-none text-dark" href="">Tesla © 2025</a>
+        <a class="text-decoration-none text-dark" href="">Privacy & Legal</a>
+        <a class="text-decoration-none text-dark" href="">Vehicle Recalls</a>
+        <a class="text-decoration-none text-dark" href="">Contact</a>
+        <a class="text-decoration-none text-dark" href="">News</a>
+        <a class="text-decoration-none text-dark" href="">Get Updates</a>
+        <a class="text-decoration-none text-dark" href="">Locations</a>
+        <a class="text-decoration-none text-dark" href="">Learn</a>
+     </div>
+     <!-- footer -->
+      <footer class="footer fixed-bottom bg-light py-2 border-top">
+  <div class="container-fluid">
+    <div class="d-flex justify-content-center align-items-center flex-wrap gap-5">
+
+      <!-- Ask a Question -->
+      <a href="" class="btn btn-light d-flex align-items-center shadow-sm px-3 text-decoration-none">
+        <i class="bi bi-chat-dots-fill me-2"></i>
+        Ask a Question
+      </a>
+
+      <!-- Schedule a Drive Today -->
+      <a href="https://www.tesla.com/drive" class="btn btn-light d-flex align-items-center shadow-sm px-3 text-decoration-none">
+        <i class="bi bi-steering-wheel me-2 text-primary"></i>
+        <span class="fw-medium">Schedule a Drive Today</span>
+      </a>
+
+    </div>
+  </div>
+</footer>
+
+</body>
+
+
+</html>

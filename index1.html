@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- cdn Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Libertinus+Mono&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <!-- tailwind css -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        * {
+            font-family: "Libertinus Mono", monospace;
+        }
+
+        body {
+            background: linear-gradient(to right, #0f172a, #1e293b);
+            ;
+        }
+    </style>
+</head>
+
+<body class="text-white font-sans">
+    <!-- nav bar -->
+    <nav id="" class="bg-gray-900/70 fixed w-full top-0 shadow-lg backdrop-blur-md z-50">
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="flex justify-between items-center py-3">
+                <h1 class="text-2xl font-bold text-blue-500">My Portfolio</h1>
+
+
+                <ul class="hidden md:flex space-x-6">
+                    <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#home">Home</a></li>
+                    <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#about">About</a></li>
+                    <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#skills">Skills</a></li>
+                    <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#projects">Projects</a>
+                    </li>
+                    <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#contact">Contact</a></li>
+                </ul>
+
+
+                <label for="menu-toggle" class="md:hidden text-white text-2xl cursor-pointer">☰</label>
+            </div>
+
+
+            <input id="menu-toggle" type="checkbox" class="peer hidden" />
+
+
+            <ul class="hidden peer-checked:flex md:hidden flex-col space-y-4 px-6 py-4 bg-gray-800/90 rounded-b-lg">
+                <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#home">Home</a></li>
+                <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#about">About</a></li>
+                <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#skills">Skills</a></li>
+                <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#projects">Projects</a></li>
+                <li><a class="hover:text-emerald-400 transition text-lg text-white" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home page -->
+    <section id="home"
+        class="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-cover bg-center"
+        style="background-image: url('https://contentstatic.techgig.com/photo/120252726/what-is-vibe-coding-and-how-is-it-revolutionising-software-industry.jpg?53090');">
+
+        <div class="bg-black bg-opacity-60 p-6 md:p-10 rounded-lg max-w-2xl">
+            <h2 class="text-3xl md:text-5xl font-bold mb-4 text-white">
+                Hi, I'm
+                <br class="block md:hidden">
+                <span class="text-emerald-400">ABIN C S</span>
+            </h2>
+            <p class="text-base md:text-lg text-gray-200 mb-6">
+               I am a passionate full stack developer who loves building creative and efficient web applications.
+            </p>
+            <a href="#projects" class="bg-blue-600 hover:bg-emerald-500 px-6 py-3 rounded-lg font-semibold text-white">
+                View My Work 🚀
+            </a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+            <div class="flex justify-center">
+                <img src="https://thumbs.dreamstime.com/b/student-avatar-illustration-user-profile-icon-youth-simple-cartoon-portrait-vector-276205499.jpg"
+                    alt="Profile Picture"
+                    class="rounded-2xl shadow-lg w-72 h-72 object-cover border-4 border-emerald-400">
+            </div>
+
+
+            <div>
+                <h2 class="text-4xl font-bold mb-6">
+                    About <span class="text-emerald-400">Me</span>
+                </h2>
+                <p class="text-lg leading-relaxed text-gray-300 mb-6">
+                    Hi! I'm <span class="text-emerald-400 font-semibold">Abin C S</span>,
+                    a passionate <span class="text-cyan-400 font-semibold">Web Developer</span>
+                    who loves building modern, responsive, and interactive websites.
+                    I enjoy solving coding challenges, experimenting with new technologies,
+                    and creating projects that blend design with functionality.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300 mb-6">
+                    With skills in <span class="text-violet-400">HTML, CSS, JavaScript, and Tailwind CSS</span>,
+                    I’m continuously learning and pushing myself to deliver clean,
+                    user-friendly, and efficient solutions.
+                </p>
+
+
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-emerald-500/20 text-emerald-400 px-4 py-2 rounded-full text-sm font-bold">Web
+                        Development</span>
+                    <span class="bg-cyan-500/20 text-cyan-400 px-4 py-2 rounded-full text-sm font-bold">UI/UX
+                        Design</span>
+                    <span
+                        class="bg-violet-500/20 text-violet-400 px-4 py-2 rounded-full text-sm font-bold">JavaScript</span>
+                    <span class="bg-blue-500/20 text-blue-400 px-4 py-2 rounded-full text-sm font-bold">Problem
+                        Solving</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Skills  -->
+   <section id="skills" class="py-20 bg-gray-900">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold mb-12 text-center text-gray-900">
+      My <span class="text-emerald-500">Skills</span>
+    </h2>
+
+    <!-- Skills Grid -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      
+      <!-- HTML -->
+      <div class="flex flex-col items-center justify-center border p-6 bg-emerald-400 rounded-lg shadow-lg 
+                  transform transition duration-300 hover:scale-105 hover:shadow-2xl hover:border-orange-500">
+        <i class="fa-brands fa-html5 text-orange-500 text-5xl mb-2"></i>
+        <span class="font-bold text-white text-2xl">HTML5</span>
+      </div>
+
+      <!-- CSS -->
+      <div class="flex flex-col items-center justify-center border p-6 bg-emerald-400 rounded-lg shadow-lg 
+                  transform transition duration-300 hover:scale-105 hover:shadow-2xl hover:border-blue-500">
+        <i class="fa-brands fa-css3-alt text-blue-500 text-5xl mb-2"></i>
+        <span class="font-bold text-white text-2xl">CSS3</span>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="flex flex-col items-center justify-center border p-6 bg-emerald-400 rounded-lg shadow-lg 
+                  transform transition duration-300 hover:scale-105 hover:shadow-2xl hover:border-yellow-400">
+        <i class="fa-brands fa-js text-yellow-400 text-5xl mb-2"></i>
+        <span class="font-bold text-white text-2xl">JavaScript</span>
+      </div>
+
+      <!-- Python + Django -->
+      <div class="flex flex-col items-center justify-center border p-6 bg-emerald-400 rounded-lg shadow-lg 
+                  transform transition duration-300 hover:scale-105 hover:shadow-2xl hover:border-blue-400">
+        <i class="fa-brands fa-python text-blue-400 text-5xl mb-2"></i>
+        <span class="font-bold text-white text-2xl">Python<br>Django</span>
+      </div>
+
+      <!-- React -->
+      <div class="flex flex-col items-center justify-center border p-6 bg-emerald-400 rounded-lg shadow-lg 
+                  transform transition duration-300 hover:scale-105 hover:shadow-2xl hover:border-sky-400">
+        <i class="fa-brands fa-react text-sky-400 text-5xl mb-2"></i>
+        <span class="font-boldtext-white text-2xl ">React</span>
+      </div>
+
+      <!-- TailwindCSS -->
+      <div class="flex flex-col items-center justify-center border p-6 bg-emerald-400 rounded-lg shadow-lg 
+                  transform transition duration-300 hover:scale-105 hover:shadow-2xl hover:border-teal-400">
+        <i class="fa-solid fa-wind text-teal-400 text-5xl mb-2"></i>
+        <span class="font-bold text-white text-2xl">TailwindCSS</span>
+      </div>
+
+      <!-- SQL -->
+      <div class="flex flex-col items-center justify-center border p-6 bg-emerald-400 rounded-lg shadow-lg 
+                  transform transition duration-300 hover:scale-105 hover:shadow-2xl hover:border-green-600">
+        <i class="fa-solid fa-database text-green-600 text-5xl mb-2"></i>
+        <span class="font-bold text-white text-2xl">SQL</span>
+      </div>
+
+      <!-- Bootstrap -->
+      <div class="flex flex-col items-center justify-center border p-6 bg-emerald-400 rounded-lg shadow-lg 
+                  transform transition duration-300 hover:scale-105 hover:shadow-2xl hover:border-purple-600">
+        <i class="fa-brands fa-bootstrap text-purple-600 text-5xl mb-2"></i>
+        <span class="font-bold text-white text-2xl">Bootstrap</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <style>
+        @keyframes grow {
+            from {
+                width: 0;
+            }
+
+            to {
+                width: 100%;
+            }
+        }
+    </style>
+    <!-- project -->
+    <section id="projects" class="bg-gray-900">
+        <div class="chefs-container">
+            <div class="max-w-4xl mx-auto px-6">
+                <h2 class="text-4xl font-bold mb-10 text-center">
+                    Featured <span class="text-emerald-400"> Projects</span>
+                </h2>
+            </div>
+            <div class="row pb-4 px-5">
+                <!-- Tesla Clone Website Card -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-lg border-0 text-center p-4 hover-card bg-emerald-400">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNBDSNM3Pczf0d8GYP0g92teDdAWdCoy6C7A&s"
+                            class="card-img-top img-fluid w-100" alt="Tesla Clone"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title text-primary mb-3 text-2xl font-bold">Tesla Clone Website</h3>
+                            <p class="card-text text-muted flex-grow-1">
+                                A modern and sleek website inspired by Tesla’s official site.
+                                It showcases various Tesla car models with smooth scrolling effects, clean layouts,
+                                and minimal design.
+                            </p>
+                            <a href="./teslapage.html" class="btn btn-primary mt-3 px-5 mx-auto">View Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant Website Card -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-lg border-0 text-center p-4 hover-card bg-emerald-400">
+                        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
+                            class="card-img-top img-fluid w-100" alt="Restaurant Website"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title text-primary mb-3 text-2xl font-bold">Restaurant Website</h3>
+                            <p class="card-text text-muted flex-grow-1">
+                                A modern and vibrant restaurant website designed to showcase delicious dishes,
+                                highlight the menu, and provide an inviting experience.
+                            </p>
+                            <a href="./resturantpage.html" class="btn btn-primary mt-3 px-5 mx-auto">View Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ShoeMart Website Card -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-lg border-0 text-center p-4 hover-card bg-emerald-400">
+                        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/1234ab229686067.Y3JvcCwxMTUwLDkwMCw2NSww.png"
+                            class="card-img-top img-fluid w-100" alt="ShoeMart Website"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title text-primary mb-3 text-2xl font-bold">ShoeMart Website</h3>
+                            <p class="card-text text-muted flex-grow-1">
+                                A stylish ShoeMart website designed to highlight trendy footwear collections.
+                                With clean layouts, smooth browsing, and modern design,
+                                it provides an elegant and user-friendly shopping experience.
+                            </p>
+                            <a href="./shoemartpage.html" class="btn btn-primary mt-3 px-5 mx-auto">View Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event Website Card -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-lg border-0 text-center p-4 hover-card bg-emerald-400">
+                        <img src="https://seoimgak.mmtcdn.com/blog/sites/default/files/images/dog-show-crufts-uk.jpg"
+                            class="card-img-top img-fluid w-100" alt="ShoeMart Website"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title text-primary mb-3 text-2xl font-bold">Pets Carnival Event Website</h3>
+                            <p class="card-text text-muted flex-grow-1">
+                                A lively and engaging event website designed for a Pets Carnival, showcasing event
+                                highlights, schedules, activities, and registration options. With a playful yet
+                                professional design, it captures the joy of pet-friendly gatherings while ensuring easy
+                                navigation for visitors. The site emphasizes colorful visuals, responsive layouts, and a
+                                fun user experience that appeals to both pet lovers and families.
+                            </p>
+                            <a href="./eventpage.html" class="btn btn-primary mt-3 px-5 mx-auto">View Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Food APP Using Figma Design -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-lg border-0 text-center p-4 hover-card bg-emerald-400">
+                        <img src="data:image/jpeg;base64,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"
+                            class="card-img-top img-fluid w-100" alt="ShoeMart Website"
+                            style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title text-primary mb-3 text-2xl font-bold">Food App Using Figma Design</h3>
+                            <p class="card-text text-muted flex-grow-1">
+                                A modern and intuitive food delivery app concept designed in Figma. The design focuses
+                                on a clean UI, smooth navigation, and engaging visuals that make browsing menus, placing
+                                orders, and tracking deliveries effortless. With a user-friendly layout, vibrant color
+                                scheme, and attention to detail, this project highlights my skills in creating sleek,
+                                mobile-first app designs that balance aesthetics with functionality.
+                            </p>
+                            <a href="https://www.figma.com/proto/W5a7Vv4Yyh091KXrrICUdP/Food-App?node-id=32-4&t=94F6oZGZWQO4rYMc-1" class="btn btn-primary mt-3 px-5 mx-auto">View Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+    </section>
+    <!-- contacts -->
+    <!-- Contact Footer -->
+    <section id="contact">
+        <footer class="bg-dark text-white pt-5 pb-4 mt-5">
+            <div class="container text-center text-md-start">
+                <div class="row">
+    
+    
+                    <!-- Quick Links -->
+                    <div class="col-md-4 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold">Quick Links</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                            <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+                            <li><a href="#projects" class="text-white text-decoration-none">Projects</a></li>
+                            <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+                        </ul>
+                    </div>
+    
+                    <!-- Contact Info -->
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold">Contact</h6>
+                        <p><i class="fa-regular fa-envelope"></i>  abinsunny105@gmail.com</p>
+                        <p><i class="fa-brands fa-linkedin"></i> Abin C S</p>
+                        <p><i class="fa-brands fa-github"></i> Abin-c-s</p>
+                        <p><i class="bi bi-phone-fill me-2"></i>+91 8086540728</p>
+                    </div>
+    
+                </div>
+    
+                <hr class="mb-4">
+    
+                <div class="row">
+                    <div class="col text-center">
+                        <p class="mb-0">&copy; 2025 | Designed by <span class="text-emerald-400">Abin C S</span></p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</body>
+
+</html>
